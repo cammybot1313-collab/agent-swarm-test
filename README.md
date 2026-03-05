@@ -4,7 +4,7 @@ This is a test repo for agent swarm.
 
 ## Installation
 
-To setp the project, run:
+To setup the project, run:
 ```
 npm install
 ```
